@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.DGPrimitives" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@android:color/black</item>
+
+        <!-- Ensure system bars draw correctly -->
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+
+        <!-- Disable fullscreen -->
+        <item name="android:windowFullscreen">false</item>
+
+    </style>
+
+</resources>
